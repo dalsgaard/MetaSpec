@@ -1,0 +1,8 @@
+{
+  "asyncapi": "3.0.0",
+  "id": "https://specfirst.dev/async/simple",
+  "info": {
+    "title": "Simple example",
+    "version": "0.1.0"
+  }
+}

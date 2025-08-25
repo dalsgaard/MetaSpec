@@ -1,0 +1,12 @@
+#! /usr/bin/env ruby
+
+require 'json'
+require_relative 'lib/async'
+
+Dir.glob(ARGV[0] || '*.async.rb').each do |input|
+  output = input.sub(/\.rb$/, '.json')
+  content = File.read(input)
+  spec = Async.spec content
+  puts "Writing #{output}"
+  File.write(output, JSON.pretty_generate(spec.to_spec))
+end
