@@ -16,7 +16,7 @@ describe 'OpenAPIObject' do
   context 'A non-empty object' do
     subject do
       OpenAPIObject.new do
-        openapi '3.1'
+        openapi '3.1.0'
         info do
         end
         server do
@@ -27,7 +27,7 @@ describe 'OpenAPIObject' do
     it 'should have a correct spec' do
       expect(subject.to_spec).to eql(
         {
-          'openapi' => '3.1',
+          'openapi' => '3.1.0',
           'info' => {},
           'servers' => [{}]
         }
